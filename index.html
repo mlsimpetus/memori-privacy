@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Memori</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+      color: #1c1c1e;
+      background: #fff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e5e5e7; background: #000; }
+      a { color: #6ab0ff; }
+    }
+    h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; }
+    .updated { color: #8a8a8e; font-style: italic; margin-top: 0; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.5rem; }
+    a { color: #0a64d6; }
+    code { font-size: 0.95em; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — Memori</h1>
+  <p class="updated">Last updated: June 21, 2026</p>
+
+  <p>Memori (&ldquo;the app&rdquo;) is a private journaling app that lets a parent
+  record little moments about their own child and receive warm, AI-generated
+  summaries over time. This policy explains what the app collects, why, and your
+  choices.</p>
+
+  <h2>Who runs the app</h2>
+  <p>The app is operated by Cameron Sylvia (&ldquo;we&rdquo;, &ldquo;us&rdquo;).
+  Questions or requests:
+  <a href="mailto:cameron.michael.sylvia@gmail.com">cameron.michael.sylvia@gmail.com</a>.</p>
+
+  <h2>What we collect</h2>
+  <ul>
+    <li><strong>Your account identity.</strong> When you sign in with Apple, we
+    receive an Apple user identifier and, if you choose to share them, your name
+    and email. We use these to create your account and show your name on the
+    moments you write.</li>
+    <li><strong>The content you create.</strong> The moments you write &mdash;
+    free text about your child, the day each happened, and any tags &mdash; and
+    the <strong>child profile</strong> you set up (the child&rsquo;s name and
+    birth date). The birth date is used to phrase the child&rsquo;s age naturally
+    in summaries.</li>
+    <li><strong>Device push token.</strong> If you enable notifications, your
+    device&rsquo;s Apple Push Notification token, so we can deliver your weekly
+    summary.</li>
+    <li><strong>Basic usage counts.</strong> We keep a count of AI-summary
+    requests per account to prevent abuse of the service. This is a count, not
+    the content of your requests.</li>
+  </ul>
+  <p>We do <strong>not</strong> run third-party advertising or analytics SDKs,
+  and we do not analyze your moment content for any purpose other than generating
+  the summaries you ask for.</p>
+
+  <h2>How your data is used and shared</h2>
+  <ul>
+    <li><strong>Storage.</strong> Your data is stored in our Supabase project
+    (Postgres database and authentication). Each family&rsquo;s data is isolated
+    by row-level security: you can only read or write your own family&rsquo;s
+    moments.</li>
+    <li><strong>AI summaries.</strong> When you request a summary or ask a
+    question, the relevant moments are sent to the Anthropic API to generate the
+    response. Anthropic processes this text to return your summary and does not
+    use API data to train its models. The summary text is then stored in your
+    account.</li>
+    <li><strong>Apple.</strong> Sign-in and push notification delivery are
+    handled by Apple.</li>
+  </ul>
+  <p>We do not sell your data, and we do not share it with anyone other than the
+  service providers above that are necessary to run the app.</p>
+
+  <h2>Data about children</h2>
+  <p>The app is used <strong>by parents</strong> to record notes <strong>about
+  their own children</strong>. All information about a child is entered by that
+  child&rsquo;s parent. The app is not directed to children and is not intended
+  for use by children.</p>
+
+  <h2>Security</h2>
+  <p>Data is encrypted in transit. Access to your data is restricted by
+  authentication and per-family row-level security. Application secrets are never
+  stored in the app.</p>
+
+  <h2>Your choices and rights</h2>
+  <ul>
+    <li><strong>Access.</strong> Your moments and summaries are always visible to
+    you in the app.</li>
+    <li><strong>Delete a moment.</strong> You can delete any individual
+    moment.</li>
+    <li><strong>Delete your account.</strong> You can delete your account and its
+    data from within the app at any time. This removes your profile, your child
+    profile(s) you created, and the moments and summaries in them.</li>
+    <li><strong>Notifications.</strong> You can turn off the daily reminder and
+    weekly summary in the app or in iOS Settings.</li>
+  </ul>
+
+  <h2>Data retention</h2>
+  <p>We keep your data until you delete the relevant moments or your account.
+  Routine encrypted backups may persist for a short period after deletion before
+  they age out.</p>
+
+  <h2>Changes</h2>
+  <p>We may update this policy. Material changes will be reflected by the
+  &ldquo;Last updated&rdquo; date above.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:cameron.michael.sylvia@gmail.com">cameron.michael.sylvia@gmail.com</a></p>
+</body>
+</html>
