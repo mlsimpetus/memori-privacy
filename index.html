@@ -30,7 +30,7 @@
 </head>
 <body>
   <h1>Privacy Policy — Memori</h1>
-  <p class="updated">Last updated: June 21, 2026</p>
+  <p class="updated">Last updated: November 20, 2026</p>
 
   <p>Memori (&ldquo;the app&rdquo;) is a private journaling app that lets a parent
   record little moments about their own child and receive warm, AI-generated
@@ -70,11 +70,15 @@
     (Postgres database and authentication). Each family&rsquo;s data is isolated
     by row-level security: you can only read or write your own family&rsquo;s
     moments.</li>
-    <li><strong>AI summaries.</strong> When you request a summary or ask a
-    question, the relevant moments are sent to the Anthropic API to generate the
-    response. Anthropic processes this text to return your summary and does not
-    use API data to train its models. The summary text is then stored in your
-    account.</li>
+    <li><strong>AI summaries.</strong> Summaries are off until you turn them on
+    in the app, and you can turn them off at any time in Settings. Turning them
+    off stops any further moments being sent to Anthropic. When summaries are on
+    and you request a summary or ask a question, the relevant moments, plus your
+    child&rsquo;s first name and age, are sent to the Anthropic API to generate
+    the response. If summaries are turned on, that week&rsquo;s moments are also
+    sent automatically each Sunday to create your weekly summary. Anthropic
+    processes this text to return your summary and does not use API data to
+    train its models. The summary text is then stored in your account.</li>
     <li><strong>Apple.</strong> Sign-in and push notification delivery are
     handled by Apple.</li>
   </ul>
@@ -98,9 +102,14 @@
     you in the app.</li>
     <li><strong>Delete a moment.</strong> You can delete any individual
     moment.</li>
-    <li><strong>Delete your account.</strong> You can delete your account and its
-    data from within the app at any time. This removes your profile, your child
-    profile(s) you created, and the moments and summaries in them.</li>
+    <li><strong>Delete your account.</strong> You can delete your account from
+    within the app at any time. Your account is scheduled for deletion and
+    permanently deleted after 7 days; signing back in before then cancels it.
+    Deletion removes your profile and devices, and any child profile where you
+    are the only parent, together with its moments and summaries. If another
+    parent shares a child with you, that child and its moments stay with them:
+    the moments you wrote remain in their timeline with your name removed (shown
+    as &ldquo;Former parent&rdquo;).</li>
     <li><strong>Notifications.</strong> You can turn off the daily reminder and
     weekly summary in the app or in iOS Settings.</li>
   </ul>
@@ -115,6 +124,7 @@
   &ldquo;Last updated&rdquo; date above.</p>
 
   <h2>Contact</h2>
-  <p><a href="mailto:cameron.michael.sylvia@gmail.com">cameron.michael.sylvia@gmail.com</a></p>
+  <p><a href="mailto:cameron.michael.sylvia@gmail.com">cameron.michael.sylvia@gmail.com</a>
+  &middot; <a href="support.html">Help &amp; support</a></p>
 </body>
 </html>
