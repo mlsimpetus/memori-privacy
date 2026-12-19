@@ -30,7 +30,7 @@
 </head>
 <body>
   <h1>Privacy Policy — Memori</h1>
-  <p class="updated">Last updated: November 20, 2026</p>
+  <p class="updated">Last updated: December 19, 2026</p>
 
   <p>Memori (&ldquo;the app&rdquo;) is a private journaling app that lets a parent
   record little moments about their own child and receive warm, AI-generated
@@ -52,17 +52,19 @@
     free text about your child, the day each happened, and any tags &mdash; and
     the <strong>child profile</strong> you set up (the child&rsquo;s name and
     birth date). The birth date is used to phrase the child&rsquo;s age naturally
-    in summaries.</li>
+    in summaries. Memories you bring in with Import become moments like any
+    others.</li>
     <li><strong>Device push token.</strong> If you enable notifications, your
     device&rsquo;s Apple Push Notification token, so we can deliver your weekly
-    summary.</li>
-    <li><strong>Basic usage counts.</strong> We keep a count of AI-summary
-    requests per account to prevent abuse of the service. This is a count, not
-    the content of your requests.</li>
+    summary and, unless you turn them off, alerts when the other parent adds a
+    moment.</li>
+    <li><strong>Basic usage counts.</strong> We keep a count of AI requests
+    per account (summaries, questions and imports) to prevent abuse of the
+    service. This is a count, not the content of your requests.</li>
   </ul>
   <p>We do <strong>not</strong> run third-party advertising or analytics SDKs,
   and we do not analyze your moment content for any purpose other than generating
-  the summaries you ask for.</p>
+  the summaries and imports you ask for.</p>
 
   <h2>How your data is used and shared</h2>
   <ul>
@@ -70,6 +72,10 @@
     (Postgres database and authentication). Each family&rsquo;s data is isolated
     by row-level security: you can only read or write your own family&rsquo;s
     moments.</li>
+    <li><strong>Your co-parent.</strong> If you invite the other parent with
+    your family code, they join your children in the app. They can read
+    those children&rsquo;s moments and summaries, edit or delete the moments,
+    and see your name on the ones you wrote.</li>
     <li><strong>AI summaries.</strong> Summaries are off until you turn them on
     in the app, and you can turn them off at any time in Settings. Turning them
     off stops any further moments being sent to Anthropic. When summaries are on
@@ -79,8 +85,22 @@
     sent automatically each Sunday to create your weekly summary. Anthropic
     processes this text to return your summary and does not use API data to
     train its models. The summary text is then stored in your account.</li>
+    <li><strong>Import.</strong> Import needs AI summaries turned on. When you
+    use it, the text you paste or the file you pick is sent to the Anthropic
+    API, a part at a time, with your child&rsquo;s first name and birth date,
+    so it can be sorted into separate dated memories. If you import a chat, the
+    messages other people wrote in it are sent too, so only import
+    conversations you are comfortable sharing this way. Anthropic answers only
+    with which lines are memories and when they happened, and does not use API
+    data to train its models. Our server does not keep a copy of what you
+    import, and nothing is added to your timeline until you have reviewed
+    it.</li>
     <li><strong>Apple.</strong> Sign-in and push notification delivery are
-    handled by Apple.</li>
+    handled by Apple. The text of a notification passes through Apple&rsquo;s
+    push service on its way to your phone: a weekly summary notification
+    includes the opening of the summary, and a new-moment alert includes the
+    name of the parent who wrote it, your child&rsquo;s name and the start of
+    the moment.</li>
   </ul>
   <p>We do not sell your data, and we do not share it with anyone other than the
   service providers above that are necessary to run the app.</p>
@@ -100,8 +120,19 @@
   <ul>
     <li><strong>Access.</strong> Your moments and summaries are always visible to
     you in the app.</li>
+    <li><strong>Export.</strong> You can save a copy of your moments and
+    summaries as a file from Settings. The file is made on your phone; once you
+    save or share it, keeping it safe is up to you.</li>
     <li><strong>Delete a moment.</strong> You can delete any individual
-    moment.</li>
+    moment, and you can undo an import, which deletes the moments it added. A
+    deleted moment disappears from every phone in your family. A hidden copy,
+    marked as deleted, stays in our database until the child&rsquo;s profile is
+    deleted with your account (below), or sooner if you ask us to erase
+    it.</li>
+    <li><strong>Remove a child.</strong> Either parent can remove a child from
+    the app. The child and their moments are then hidden from both parents but
+    not erased. Contact us if you want a removed child restored or permanently
+    erased.</li>
     <li><strong>Delete your account.</strong> You can delete your account from
     within the app at any time. Your account is scheduled for deletion and
     permanently deleted after 7 days; signing back in before then cancels it.
@@ -110,13 +141,15 @@
     parent shares a child with you, that child and its moments stay with them:
     the moments you wrote remain in their timeline with your name removed (shown
     as &ldquo;Former parent&rdquo;).</li>
-    <li><strong>Notifications.</strong> You can turn off the daily reminder and
-    weekly summary in the app or in iOS Settings.</li>
+    <li><strong>Notifications.</strong> You can turn off the daily reminder,
+    new-moment alerts and the weekly summary in the app or in iOS
+    Settings.</li>
   </ul>
 
   <h2>Data retention</h2>
-  <p>We keep your data until you delete the relevant moments or your account.
-  Routine encrypted backups may persist for a short period after deletion before
+  <p>We keep your data until you delete your account. Moments you delete and
+  children you remove are hidden right away but kept as described above; email
+  us to have them erased sooner. Routine encrypted backups may persist for a short period after deletion before
   they age out.</p>
 
   <h2>Changes</h2>
